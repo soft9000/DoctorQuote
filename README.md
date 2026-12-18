@@ -8,13 +8,11 @@
 
 💎Daily inspirations at [MightyMaxims.com](http://mightymaxims.com). 
 
-💎Too many books on [Amazon](https://us.amazon.com/stores/Randall-Nagy/author/B08ZJLH1VN).
+💎Too many books on [Amazon](https://www.amazon.com/stores/Doctor-Quote/author/B0HDR1VXZX/allbooks).
 
 💎Author nexus on [Ko-Fi](https://ko-fi.com/doctorquote). 
 
 💎Too many videos on [YouTube](https://www.youtube.com/@MightyMaxims). 
-
-💎As well as the same on [Rumble](https://rumble.com/user/DoctorQuote). 
 
 🤓For real 'quoties, we've also a [quote cleanup challenge](https://github.com/soft9000/mightymaxims) to share!
 
